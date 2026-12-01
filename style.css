@@ -1,0 +1,64 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 48px 16px;
+  background: #f3f5f9;
+  color: #1d2939;
+  font: 16px/1.5 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+.container { width: min(100%, 680px); margin: 0 auto; }
+header { margin-bottom: 28px; }
+.eyebrow { color: #5265c7; font-size: 12px; font-weight: 700; letter-spacing: .12em; }
+h1 { margin: 6px 0; font-size: clamp(32px, 6vw, 44px); }
+.subtitle { margin: 0; color: #667085; }
+.task-panel {
+  padding: 28px;
+  border: 1px solid #e4e7ec;
+  border-radius: 18px;
+  background: white;
+  box-shadow: 0 12px 32px rgba(16, 24, 40, .06);
+}
+label { display: block; margin-bottom: 8px; font-weight: 650; }
+.form-row { display: flex; gap: 10px; }
+input {
+  min-width: 0;
+  flex: 1;
+  padding: 12px 14px;
+  border: 1px solid #d0d5dd;
+  border-radius: 10px;
+  font: inherit;
+}
+button {
+  padding: 12px 18px;
+  border: 0;
+  border-radius: 10px;
+  background: #4659c7;
+  color: white;
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+}
+button:hover { background: #3547ad; }
+button:focus-visible, input:focus-visible { outline: 3px solid #aab5ff; outline-offset: 2px; }
+#message { min-height: 24px; margin: 10px 0 4px; color: #b42318; font-size: 14px; }
+#list { display: grid; gap: 10px; margin: 8px 0 0; padding: 0; list-style: none; }
+#list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 14px;
+  border: 1px solid #eaecf0;
+  border-radius: 10px;
+  overflow-wrap: anywhere;
+}
+#list li button { flex: 0 0 auto; padding: 7px 11px; background: #fff0f0; color: #b42318; font-size: 14px; }
+#list li button:hover { background: #ffe0e0; }
+.empty { color: #98a2b3; text-align: center; padding: 12px; }
+footer { margin-top: 18px; color: #667085; text-align: center; font-size: 13px; }
+@media (max-width: 480px) {
+  body { padding-top: 28px; }
+  .task-panel { padding: 20px; }
+  .form-row { flex-direction: column; }
+}

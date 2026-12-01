@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Task List</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <p class="eyebrow">MY PRODUCTIVITY SPACE</p>
+      <h1>My Task List</h1>
+      <p class="subtitle">Add tasks, keep track of them, and come back anytime.</p>
+    </header>
+
+    <section class="task-panel" aria-label="Task list">
+      <form id="form">
+        <label for="text">New task</label>
+        <div class="form-row">
+          <input id="text" type="text" maxlength="200" placeholder="What needs to get done?" autocomplete="off">
+          <button type="submit">Add task</button>
+        </div>
+      </form>
+      <p id="message" role="status" aria-live="polite"></p>
+      <ul id="list"></ul>
+      <p id="empty" class="empty">No tasks yet. Add your first task above.</p>
+    </section>
+    <footer>Tasks are saved in this browser on this device.</footer>
+  </main>
+</body>
+</html>
